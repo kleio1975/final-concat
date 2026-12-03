@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  /* Final Cut Pro macOS Pro Dark Graphite Palette */
+  --page: #141416;
+  --chrome: #252528;
+  --launch-panel: #1C1C1F;
+  --launch-raised: #26262A;
+  --launch-field: #161618;
+  --field-active: #34343A;
+  --panel: #1E1E21;
+  --raised: #2A2A2E;
+  --well: #131315;
+  --lcd: #0B0B0D;
+  --line: rgba(0, 0, 0, 0.72);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --bevel: rgba(255, 255, 255, 0.06);
+
+  --fg: #E5E5EA;
+  --fg-muted: #9A9AA2;
+  --fg-dim: #686870;
+  --fg-hot: #FFFFFF;
+
+  /* Final Cut Pro Semantic Accents */
+  --accent: #0A84FF;
+  --accent-hover: #2E97FF;
+  --accent-soft: rgba(10, 132, 255, 0.22);
+  --on-accent: #FFFFFF;
+
+  --fcp-yellow: #FFCC00;
+  --fcp-red: #FF3B30;
+  --fcp-cyan: #5AC8FA;
+  --green: #30D158;
+  --warn: #FFCC00;
+  --danger: #FF453A;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--page);
+  color: var(--fg);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[draggable="true"] {
+  -webkit-user-drag: element;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-lcd {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Compact Final Cut Pro Inspector Track & Thumb */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  border-radius: 9999px;
+  background: #3A3A40;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #D8D8DF;
+  border: 1px solid #0B0B0D;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #FFFFFF;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #D8D8DF;
+  border: 1px solid #0B0B0D;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
+  cursor: pointer;
+}
